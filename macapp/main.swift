@@ -57,9 +57,20 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
         window.contentView = web
         window.center()
         window.setFrameAutosaveName("MainWindow")
-        window.makeKeyAndOrderFront(nil)
         web.load(URLRequest(url: home))
+        showWindow()
     }
+
+    /// Brings the window to the front. Only works once the app has finished launching: asked any earlier,
+    /// macOS ignores it and the window opens behind the other apps.
+    func showWindow() {
+        if window.isMiniaturized { window.deminiaturize(nil) }
+        window.makeKeyAndOrderFront(nil)
+        window.orderFrontRegardless()
+        NSApp.activate(ignoringOtherApps: true)
+    }
+    // the app's icon clicked while it is already running
+    func applicationShouldHandleReopen(_ app: NSApplication, hasVisibleWindows: Bool) -> Bool { showWindow(); return false }
 
     func applicationShouldTerminateAfterLastWindowClosed(_ app: NSApplication) -> Bool { true }
 
@@ -164,5 +175,4 @@ let app = NSApplication.shared
 let delegate = AppDelegate()
 app.delegate = delegate
 app.setActivationPolicy(.regular)
-app.activate(ignoringOtherApps: true)
 app.run()

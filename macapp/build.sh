@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds "Les Misérables.app" and installs it in /Applications.
+# Builds "Les Miserables.app" (shown as "Les Misérables") and installs it in /Applications.
 #   ./macapp/build.sh            (run again after every change to index.html or data/)
 # The app is the web app, unchanged: it bundles a copy of index.html and data/ and shows it in its own
 # window, with no server and no network. Chapters read and settings are kept by the app itself (they
@@ -8,11 +8,14 @@ set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 SRC="$(dirname "$HERE")"
 NAME="Les Misérables"
+# The file name has no accent: with "é" in it, macOS refuses to open the app on a double-click ("can't be
+# opened", error -10810). Finder still shows $NAME, from the InfoPlist.strings files written below.
+FILE="Les Miserables"
 ID="local.lemiz"
 DEST="${INSTALL_DIR:-/Applications}"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
-APP="$WORK/$NAME.app"
+APP="$WORK/$FILE.app"
 
 echo "• compiling"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources/web"
@@ -33,7 +36,9 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
   <key>CFBundleName</key><string>$NAME</string>
-  <key>CFBundleDisplayName</key><string>$NAME</string>
+  <key>CFBundleDisplayName</key><string>$FILE</string>
+  <key>LSHasLocalizedDisplayName</key><true/>
+  <key>CFBundleDevelopmentRegion</key><string>en</string>
   <key>CFBundleIdentifier</key><string>$ID</string>
   <key>CFBundleExecutable</key><string>LesMiserables</string>
   <key>CFBundleIconFile</key><string>AppIcon</string>
@@ -45,12 +50,16 @@ cat > "$APP/Contents/Info.plist" <<PLIST
   <key>NSHighResolutionCapable</key><true/>
 </dict></plist>
 PLIST
+for L in en fr; do
+  mkdir -p "$APP/Contents/Resources/$L.lproj"
+  printf 'CFBundleDisplayName = "%s";\nCFBundleName = "%s";\n' "$NAME" "$NAME" > "$APP/Contents/Resources/$L.lproj/InfoPlist.strings"
+done
 
 codesign --force --deep -s - "$APP" >/dev/null 2>&1 || true
 
 echo "• installing to $DEST"
 osascript -e "if application id \"$ID\" is running then tell application id \"$ID\" to quit" >/dev/null 2>&1 || true
-rm -rf "$DEST/$NAME.app"
-ditto "$APP" "$DEST/$NAME.app"
-touch "$DEST/$NAME.app"
-echo "Done: $DEST/$NAME.app"
+rm -rf "$DEST/$FILE.app" "$DEST/$NAME.app"  # the second is the old, accented file name
+ditto "$APP" "$DEST/$FILE.app"
+touch "$DEST/$FILE.app"
+echo "Done: $DEST/$FILE.app"

@@ -16,7 +16,7 @@ speech. Run it after every `build_site.py`; running it twice changes nothing.
 
 ## After every change: web and Mac
 
-The reader exists as the web app and as a Mac app, `/Applications/Les Misérables.app`. The Mac app is a
+The reader exists as the web app and as a Mac app, `/Applications/Les Miserables.app`. The Mac app is a
 window around a bundled copy of `index.html` and `data/` (see `macapp/`), so there is one code base, but
 the copy has to be refreshed. After changing `index.html` or `data/`, do both:
 
