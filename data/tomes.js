@@ -6,7 +6,7 @@ window.LM_TOMES=[
    {
     "num": "Livre premier",
     "title": "Un juste",
-    "titleEn": "A Fair",
+    "titleEn": "An Upright Man",
     "chapters": [
      {
       "num": "I",
@@ -19,7 +19,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Monsieur Myriel devient monseigneur Bienvenu",
-      "titleEn": "Monsieur Myriel becomes Monseigneur Bienvenue",
+      "titleEn": "Monsieur Myriel Becomes Monseigneur Bienvenu",
       "file": "data/tome1/l1c02.js",
       "start": 5819,
       "len": 10008
@@ -27,7 +27,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "À bon évêque dur évêché",
-      "titleEn": "To Good Bishop Hard Bishopric",
+      "titleEn": "A Hard Bishopric for a Good Bishop",
       "file": "data/tome1/l1c03.js",
       "start": 15827,
       "len": 4203
@@ -35,7 +35,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Les œuvres semblables aux paroles",
-      "titleEn": "Works similar to words",
+      "titleEn": "Deeds to Match Words",
       "file": "data/tome1/l1c04.js",
       "start": 20030,
       "len": 15347
@@ -43,7 +43,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Que monseigneur Bienvenu faisait durer trop longtemps ses soutanes",
-      "titleEn": "That Monseigneur Bienvenu made his cassocks last too long",
+      "titleEn": "How Monseigneur Bienvenu Made His Cassocks Last Too Long",
       "file": "data/tome1/l1c05.js",
       "start": 35377,
       "len": 5723
@@ -51,7 +51,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Par qui il faisait garder sa maison",
-      "titleEn": "By whom he kept his house",
+      "titleEn": "By Whom He Had His House Guarded",
       "file": "data/tome1/l1c06.js",
       "start": 41100,
       "len": 12011
@@ -59,7 +59,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Cravatte",
-      "titleEn": "Tie",
+      "titleEn": "Cravatte",
       "file": "data/tome1/l1c07.js",
       "start": 53111,
       "len": 6767
@@ -67,7 +67,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Philosophie après boire",
-      "titleEn": "Philosophy after drinking",
+      "titleEn": "Philosophy After Drinking",
       "file": "data/tome1/l1c08.js",
       "start": 59878,
       "len": 7613
@@ -75,7 +75,7 @@ window.LM_TOMES=[
      {
       "num": "IX",
       "title": "Le frère raconté par la sœur",
-      "titleEn": "The brother told by the sister",
+      "titleEn": "The Brother as Described by the Sister",
       "file": "data/tome1/l1c09.js",
       "start": 67491,
       "len": 7812
@@ -91,7 +91,7 @@ window.LM_TOMES=[
      {
       "num": "XI",
       "title": "Une restriction",
-      "titleEn": "A restriction",
+      "titleEn": "A Reservation",
       "file": "data/tome1/l1c11.js",
       "start": 99792,
       "len": 9084
@@ -99,7 +99,7 @@ window.LM_TOMES=[
      {
       "num": "XII",
       "title": "Solitude de monseigneur Bienvenu",
-      "titleEn": "Monseigneur's Solitude Welcome",
+      "titleEn": "The Solitude of Monseigneur Bienvenu",
       "file": "data/tome1/l1c12.js",
       "start": 108876,
       "len": 5997
@@ -107,7 +107,7 @@ window.LM_TOMES=[
      {
       "num": "XIII",
       "title": "Ce qu'il croyait",
-      "titleEn": "What he believed",
+      "titleEn": "What He Believed",
       "file": "data/tome1/l1c13.js",
       "start": 114873,
       "len": 8631
@@ -115,7 +115,7 @@ window.LM_TOMES=[
      {
       "num": "XIV",
       "title": "Ce qu'il pensait",
-      "titleEn": "What he thought",
+      "titleEn": "What He Thought",
       "file": "data/tome1/l1c14.js",
       "start": 123504,
       "len": 5485
@@ -130,7 +130,7 @@ window.LM_TOMES=[
      {
       "num": "I",
       "title": "Le soir d'un jour de marche",
-      "titleEn": "On the evening of a day of walking",
+      "titleEn": "The Evening of a Day's Walking",
       "file": "data/tome1/l2c01.js",
       "start": 128989,
       "len": 22631
@@ -138,7 +138,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "La prudence conseillée à la sagesse",
-      "titleEn": "Prudence advised to wisdom",
+      "titleEn": "Prudence Urged upon Wisdom",
       "file": "data/tome1/l2c02.js",
       "start": 151620,
       "len": 8008
@@ -146,7 +146,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Héroïsme de l'obéissance passive",
-      "titleEn": "Heroism of Passive Obedience",
+      "titleEn": "The Heroism of Passive Obedience",
       "file": "data/tome1/l2c03.js",
       "start": 159628,
       "len": 10735
@@ -154,7 +154,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Détails sur les fromageries de Pontarlier",
-      "titleEn": "Details about Pontarlier cheese shops",
+      "titleEn": "Details Concerning the Cheese Dairies of Pontarlier",
       "file": "data/tome1/l2c04.js",
       "start": 170363,
       "len": 7330
@@ -162,7 +162,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Tranquillité",
-      "titleEn": "Tranquility",
+      "titleEn": "Tranquillity",
       "file": "data/tome1/l2c05.js",
       "start": 177693,
       "len": 2889
@@ -178,7 +178,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Le dedans du désespoir",
-      "titleEn": "The Inside of Despair",
+      "titleEn": "Despair from Within",
       "file": "data/tome1/l2c07.js",
       "start": 191901,
       "len": 16093
@@ -194,7 +194,7 @@ window.LM_TOMES=[
      {
       "num": "IX",
       "title": "Nouveaux griefs",
-      "titleEn": "New grievances",
+      "titleEn": "Fresh Grievances",
       "file": "data/tome1/l2c09.js",
       "start": 212051,
       "len": 2372
@@ -202,7 +202,7 @@ window.LM_TOMES=[
      {
       "num": "X",
       "title": "L'homme réveillé",
-      "titleEn": "The Awakened Man",
+      "titleEn": "The Man Awakes",
       "file": "data/tome1/l2c10.js",
       "start": 214423,
       "len": 6059
@@ -210,7 +210,7 @@ window.LM_TOMES=[
      {
       "num": "XI",
       "title": "Ce qu'il fait",
-      "titleEn": "What he does",
+      "titleEn": "What He Does",
       "file": "data/tome1/l2c11.js",
       "start": 220482,
       "len": 7621
@@ -218,7 +218,7 @@ window.LM_TOMES=[
      {
       "num": "XII",
       "title": "L'évêque travaille",
-      "titleEn": "The Bishop is working",
+      "titleEn": "The Bishop at Work",
       "file": "data/tome1/l2c12.js",
       "start": 228103,
       "len": 6019
@@ -236,12 +236,12 @@ window.LM_TOMES=[
    {
     "num": "Livre troisième",
     "title": "En l'année 1817",
-    "titleEn": "In the year 1817",
+    "titleEn": "In the Year 1817",
     "chapters": [
      {
       "num": "I",
       "title": "L'année 1817",
-      "titleEn": "The year 1817",
+      "titleEn": "The Year 1817",
       "file": "data/tome1/l3c01.js",
       "start": 251730,
       "len": 12944
@@ -249,7 +249,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Double quatuor",
-      "titleEn": "Double quartet",
+      "titleEn": "A Double Quartet",
       "file": "data/tome1/l3c02.js",
       "start": 264674,
       "len": 8709
@@ -257,7 +257,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Quatre à quatre",
-      "titleEn": "Four to four",
+      "titleEn": "Four and Four",
       "file": "data/tome1/l3c03.js",
       "start": 273383,
       "len": 8266
@@ -265,7 +265,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Tholomyès est si joyeux qu'il chante une chanson espagnole",
-      "titleEn": "Tholomyes is so happy that he sings a Spanish song",
+      "titleEn": "Tholomyès Is So Merry That He Sings a Spanish Song",
       "file": "data/tome1/l3c04.js",
       "start": 281649,
       "len": 4839
@@ -273,7 +273,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Chez Bombarda",
-      "titleEn": "Chez Bombarda",
+      "titleEn": "At Bombarda's",
       "file": "data/tome1/l3c05.js",
       "start": 286488,
       "len": 5158
@@ -281,7 +281,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Chapitre où l'on s'adore",
-      "titleEn": "Chapter where we love each other",
+      "titleEn": "A Chapter in Which They Adore One Another",
       "file": "data/tome1/l3c06.js",
       "start": 291646,
       "len": 2580
@@ -289,7 +289,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Sagesse de Tholomyès",
-      "titleEn": "Wisdom of Tholomyes",
+      "titleEn": "The Wisdom of Tholomyès",
       "file": "data/tome1/l3c07.js",
       "start": 294226,
       "len": 11538
@@ -297,7 +297,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Mort d'un cheval",
-      "titleEn": "Death of a horse",
+      "titleEn": "The Death of a Horse",
       "file": "data/tome1/l3c08.js",
       "start": 305764,
       "len": 4475
@@ -305,7 +305,7 @@ window.LM_TOMES=[
      {
       "num": "IX",
       "title": "Fin joyeuse de la joie",
-      "titleEn": "Joyful end of joy",
+      "titleEn": "A Merry End to Merriment",
       "file": "data/tome1/l3c09.js",
       "start": 310239,
       "len": 5024
@@ -315,12 +315,12 @@ window.LM_TOMES=[
    {
     "num": "Livre quatrième",
     "title": "Confier, c'est quelquefois livrer",
-    "titleEn": "To trust is sometimes to deliver",
+    "titleEn": "To Entrust Is Sometimes to Deliver Up",
     "chapters": [
      {
       "num": "I",
       "title": "Une mère qui en rencontre une autre",
-      "titleEn": "A mother who meets another",
+      "titleEn": "One Mother Meets Another",
       "file": "data/tome1/l4c01.js",
       "start": 315263,
       "len": 17834
@@ -328,7 +328,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Première esquisse de deux figures louches",
-      "titleEn": "First sketch of two shady figures",
+      "titleEn": "First Sketch of Two Shady Characters",
       "file": "data/tome1/l4c02.js",
       "start": 333097,
       "len": 4268
@@ -336,7 +336,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "L'Alouette",
-      "titleEn": "L'Alouette",
+      "titleEn": "The Lark",
       "file": "data/tome1/l4c03.js",
       "start": 337365,
       "len": 5574
@@ -346,12 +346,12 @@ window.LM_TOMES=[
    {
     "num": "Livre cinquième",
     "title": "La descente",
-    "titleEn": "The descent",
+    "titleEn": "The Descent",
     "chapters": [
      {
       "num": "I",
       "title": "Histoire d'un progrès dans les verroteries noires",
-      "titleEn": "History of progress in black verroteries",
+      "titleEn": "The Story of an Advance in Black Glass Beads",
       "file": "data/tome1/l5c01.js",
       "start": 342939,
       "len": 2984
@@ -359,7 +359,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "M. Madeleine",
-      "titleEn": "Mr. Madeleine",
+      "titleEn": "Monsieur Madeleine",
       "file": "data/tome1/l5c02.js",
       "start": 345923,
       "len": 7529
@@ -367,7 +367,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Sommes déposées chez Laffitte",
-      "titleEn": "Deposited at Laffitte",
+      "titleEn": "Sums Deposited with Laffitte",
       "file": "data/tome1/l5c03.js",
       "start": 353452,
       "len": 6479
@@ -375,7 +375,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "M. Madeleine en deuil",
-      "titleEn": "Mr. Madeleine in mourning",
+      "titleEn": "Monsieur Madeleine in Mourning",
       "file": "data/tome1/l5c04.js",
       "start": 359931,
       "len": 4494
@@ -383,7 +383,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Vagues éclairs à l'horizon",
-      "titleEn": "Lightning waves on the horizon",
+      "titleEn": "Faint Flashes of Lightning on the Horizon",
       "file": "data/tome1/l5c05.js",
       "start": 364425,
       "len": 11509
@@ -391,7 +391,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Le père Fauchelevent",
-      "titleEn": "Father Fauchelevent",
+      "titleEn": "Old Fauchelevent",
       "file": "data/tome1/l5c06.js",
       "start": 375934,
       "len": 5592
@@ -399,7 +399,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Fauchelevent devient jardinier à Paris",
-      "titleEn": "Fauchelevent becomes a gardener in Paris",
+      "titleEn": "Fauchelevent Becomes a Gardener in Paris",
       "file": "data/tome1/l5c07.js",
       "start": 381526,
       "len": 2560
@@ -407,7 +407,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Madame Victurnien dépense trente-cinq francs pour la morale",
-      "titleEn": "Madame Victurnien spends thirty-five francs on morals.",
+      "titleEn": "Madame Victurnien Spends Thirty-Five Francs on Morality",
       "file": "data/tome1/l5c08.js",
       "start": 384086,
       "len": 5871
@@ -415,7 +415,7 @@ window.LM_TOMES=[
      {
       "num": "IX",
       "title": "Succès de Madame Victurnien",
-      "titleEn": "Success of Madame Victurnien",
+      "titleEn": "Madame Victurnien's Success",
       "file": "data/tome1/l5c09.js",
       "start": 389957,
       "len": 5140
@@ -423,7 +423,7 @@ window.LM_TOMES=[
      {
       "num": "X",
       "title": "Suite du succès",
-      "titleEn": "Success story",
+      "titleEn": "The Success Continued",
       "file": "data/tome1/l5c10.js",
       "start": 395097,
       "len": 10285
@@ -431,7 +431,7 @@ window.LM_TOMES=[
      {
       "num": "XI",
       "title": "_Christus nos liberavit_",
-      "titleEn": "Christus our Liberavit",
+      "titleEn": "Christus nos liberavit",
       "file": "data/tome1/l5c11.js",
       "start": 405382,
       "len": 1710
@@ -439,7 +439,7 @@ window.LM_TOMES=[
      {
       "num": "XII",
       "title": "Le désœuvrement de M. Bamatabois",
-      "titleEn": "The idleness of Mr. Bamatabois",
+      "titleEn": "The Idleness of Monsieur Bamatabois",
       "file": "data/tome1/l5c12.js",
       "start": 407092,
       "len": 5411
@@ -447,7 +447,7 @@ window.LM_TOMES=[
      {
       "num": "XIII",
       "title": "Solution de quelques questions de police municipale",
-      "titleEn": "Solution of some municipal police issues",
+      "titleEn": "The Settling of Some Questions of Municipal Policing",
       "file": "data/tome1/l5c13.js",
       "start": 412503,
       "len": 20287
@@ -462,7 +462,7 @@ window.LM_TOMES=[
      {
       "num": "I",
       "title": "Commencement du repos",
-      "titleEn": "Beginning of rest",
+      "titleEn": "The Beginning of Rest",
       "file": "data/tome1/l6c01.js",
       "start": 432790,
       "len": 6892
@@ -470,7 +470,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Comment Jean peut devenir Champ",
-      "titleEn": "How John Can Become a Field",
+      "titleEn": "How Jean Can Become Champ",
       "file": "data/tome1/l6c02.js",
       "start": 439682,
       "len": 17405
@@ -480,7 +480,7 @@ window.LM_TOMES=[
    {
     "num": "Livre septième",
     "title": "L'affaire Champmathieu",
-    "titleEn": "The Champmathieu case",
+    "titleEn": "The Champmathieu Affair",
     "chapters": [
      {
       "num": "I",
@@ -493,7 +493,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Perspicacité de maître Scaufflaire",
-      "titleEn": "Master Scaufflaire's Perspicacity",
+      "titleEn": "The Shrewdness of Maître Scaufflaire",
       "file": "data/tome1/l7c02.js",
       "start": 463201,
       "len": 8628
@@ -501,7 +501,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Une tempête sous un crâne",
-      "titleEn": "A storm under a skull",
+      "titleEn": "A Tempest in a Skull",
       "file": "data/tome1/l7c03.js",
       "start": 471829,
       "len": 40393
@@ -509,7 +509,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Formes que prend la souffrance pendant le sommeil",
-      "titleEn": "Forms that suffering takes during sleep",
+      "titleEn": "Forms Taken by Suffering During Sleep",
       "file": "data/tome1/l7c04.js",
       "start": 512222,
       "len": 6411
@@ -517,7 +517,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Bâtons dans les roues",
-      "titleEn": "Sticks in the wheels",
+      "titleEn": "Spokes in the Wheels",
       "file": "data/tome1/l7c05.js",
       "start": 518633,
       "len": 21705
@@ -525,7 +525,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "La sœur Simplice mise à l'épreuve",
-      "titleEn": "Sister Simplice put to the test",
+      "titleEn": "Sister Simplice Put to the Test",
       "file": "data/tome1/l7c06.js",
       "start": 540338,
       "len": 13682
@@ -533,7 +533,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Le voyageur arrivé prend ses précautions pour repartir.",
-      "titleEn": "The arriving traveler takes precautions to leave.",
+      "titleEn": "The Traveller, on Arriving, Makes Arrangements to Leave Again",
       "file": "data/tome1/l7c07.js",
       "start": 554020,
       "len": 8795
@@ -541,7 +541,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Entrée de faveur",
-      "titleEn": "Entry of favour",
+      "titleEn": "Admission by Favour",
       "file": "data/tome1/l7c08.js",
       "start": 562815,
       "len": 6669
@@ -549,7 +549,7 @@ window.LM_TOMES=[
      {
       "num": "IX",
       "title": "Un lieu où des convictions sont en train de se former",
-      "titleEn": "A place where convictions are being formed",
+      "titleEn": "A Place Where Convictions Are in the Making",
       "file": "data/tome1/l7c09.js",
       "start": 569484,
       "len": 14448
@@ -557,7 +557,7 @@ window.LM_TOMES=[
      {
       "num": "X",
       "title": "Le système de dénégations",
-      "titleEn": "The system of denials",
+      "titleEn": "The System of Denials",
       "file": "data/tome1/l7c10.js",
       "start": 583932,
       "len": 15018
@@ -565,7 +565,7 @@ window.LM_TOMES=[
      {
       "num": "XI",
       "title": "Champmathieu de plus en plus étonné",
-      "titleEn": "Champmathieu more and more surprised",
+      "titleEn": "Champmathieu More and More Astonished",
       "file": "data/tome1/l7c11.js",
       "start": 598950,
       "len": 9005
@@ -575,12 +575,12 @@ window.LM_TOMES=[
    {
     "num": "Livre huitième",
     "title": "Contre-coup",
-    "titleEn": "Counter-coup",
+    "titleEn": "Aftershock",
     "chapters": [
      {
       "num": "I",
       "title": "Dans quel miroir M. Madeleine regarde ses cheveux",
-      "titleEn": "In Which Mirror Mr. Madeleine Looks at Her Hair",
+      "titleEn": "In What Mirror Monsieur Madeleine Looks at His Hair",
       "file": "data/tome1/l8c01.js",
       "start": 607955,
       "len": 5001
@@ -588,7 +588,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Fantine heureuse",
-      "titleEn": "Happy Fantine",
+      "titleEn": "Fantine Happy",
       "file": "data/tome1/l8c02.js",
       "start": 612956,
       "len": 7990
@@ -596,7 +596,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Javert content",
-      "titleEn": "Javert content",
+      "titleEn": "Javert Satisfied",
       "file": "data/tome1/l8c03.js",
       "start": 620946,
       "len": 7391
@@ -604,7 +604,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "L'autorité reprend ses droits",
-      "titleEn": "Authority takes back its rights",
+      "titleEn": "Authority Reasserts Its Rights",
       "file": "data/tome1/l8c04.js",
       "start": 628337,
       "len": 7476
@@ -612,7 +612,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Tombeau convenable",
-      "titleEn": "Adequate tomb",
+      "titleEn": "A Fitting Grave",
       "file": "data/tome1/l8c05.js",
       "start": 635813,
       "len": 11008
@@ -1298,7 +1298,7 @@ window.LM_TOMES=[
    {
     "num": "Livre premier",
     "title": "Paris étudié dans son atome",
-    "titleEn": "Paris studied in its atom",
+    "titleEn": "Paris Studied in Its Atom",
     "chapters": [
      {
       "num": "I",
@@ -1311,7 +1311,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Quelques-uns de ses signes particuliers",
-      "titleEn": "Some of its special signs",
+      "titleEn": "Some of His Distinguishing Marks",
       "file": "data/tome3/l1c02.js",
       "start": 1302,
       "len": 2648
@@ -1319,7 +1319,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Il est agréable",
-      "titleEn": "It's nice",
+      "titleEn": "He Is Agreeable",
       "file": "data/tome3/l1c03.js",
       "start": 3950,
       "len": 2291
@@ -1327,7 +1327,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Il peut être utile",
-      "titleEn": "It can be useful",
+      "titleEn": "He Can Be Useful",
       "file": "data/tome3/l1c04.js",
       "start": 6241,
       "len": 1342
@@ -1335,7 +1335,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Ses frontières",
-      "titleEn": "Its borders",
+      "titleEn": "His Frontiers",
       "file": "data/tome3/l1c05.js",
       "start": 7583,
       "len": 4827
@@ -1343,7 +1343,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Un peu d'histoire",
-      "titleEn": "A bit of history",
+      "titleEn": "A Little History",
       "file": "data/tome3/l1c06.js",
       "start": 12410,
       "len": 3907
@@ -1351,7 +1351,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Le gamin aurait sa place dans les classifications de l'Inde",
-      "titleEn": "The boy would have his place in the classifications of India",
+      "titleEn": "The Gamin Would Have His Place in the Classifications of India",
       "file": "data/tome3/l1c07.js",
       "start": 16317,
       "len": 3731
@@ -1359,7 +1359,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Où on lira un mot charmant du dernier roi",
-      "titleEn": "Where we'll read a charming word from the last king",
+      "titleEn": "In Which the Reader Will Find a Charming Remark of the Last King",
       "file": "data/tome3/l1c08.js",
       "start": 20048,
       "len": 2945
@@ -1383,7 +1383,7 @@ window.LM_TOMES=[
      {
       "num": "XI",
       "title": "Railler, régner",
-      "titleEn": "Railler, Reign",
+      "titleEn": "To Mock, to Reign",
       "file": "data/tome3/l1c11.js",
       "start": 30900,
       "len": 4446
@@ -1391,7 +1391,7 @@ window.LM_TOMES=[
      {
       "num": "XII",
       "title": "L'avenir latent dans le peuple",
-      "titleEn": "The latent future of the people",
+      "titleEn": "The Future Latent in the People",
       "file": "data/tome3/l1c12.js",
       "start": 35346,
       "len": 2028
@@ -1399,7 +1399,7 @@ window.LM_TOMES=[
      {
       "num": "XIII",
       "title": "Le petit Gavroche",
-      "titleEn": "The little Gavroche",
+      "titleEn": "Little Gavroche",
       "file": "data/tome3/l1c13.js",
       "start": 37374,
       "len": 4945
@@ -1414,7 +1414,7 @@ window.LM_TOMES=[
      {
       "num": "I",
       "title": "Quatrevingt-dix ans et trente-deux dents",
-      "titleEn": "Ninety years and thirty-two teeth",
+      "titleEn": "Ninety Years and Thirty-Two Teeth",
       "file": "data/tome3/l2c01.js",
       "start": 42319,
       "len": 3943
@@ -1422,7 +1422,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Tel maître, tel logis",
-      "titleEn": "Such a master, such a home",
+      "titleEn": "Like Master, Like Dwelling",
       "file": "data/tome3/l2c02.js",
       "start": 46262,
       "len": 2377
@@ -1430,7 +1430,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Luc-Esprit",
-      "titleEn": "Luc - Esprit",
+      "titleEn": "Luc-Esprit",
       "file": "data/tome3/l2c03.js",
       "start": 48639,
       "len": 1860
@@ -1438,7 +1438,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Aspirant centenaire",
-      "titleEn": "Aspiring Centenary",
+      "titleEn": "An Aspiring Centenarian",
       "file": "data/tome3/l2c04.js",
       "start": 50499,
       "len": 1625
@@ -1454,7 +1454,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Où l'on entrevoit la Magnon et ses deux petits",
-      "titleEn": "Where you can see the Magnon and its two little girls",
+      "titleEn": "In Which We Catch a Glimpse of La Magnon and Her Two Little Ones",
       "file": "data/tome3/l2c06.js",
       "start": 54622,
       "len": 3993
@@ -1462,7 +1462,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Règle: Ne recevoir personne que le soir",
-      "titleEn": "Rule: Receive no one except in the evening",
+      "titleEn": "Rule: Receive No One Except in the Evening",
       "file": "data/tome3/l2c07.js",
       "start": 58615,
       "len": 1146
@@ -1470,7 +1470,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Les deux ne font pas la paire",
-      "titleEn": "The two do not pair.",
+      "titleEn": "Two Do Not Make a Pair",
       "file": "data/tome3/l2c08.js",
       "start": 59761,
       "len": 4573
@@ -1480,12 +1480,12 @@ window.LM_TOMES=[
    {
     "num": "Livre troisième",
     "title": "Le grand-père et le petit-fils",
-    "titleEn": "Grandfather and grandson",
+    "titleEn": "The Grandfather and the Grandson",
     "chapters": [
      {
       "num": "I",
       "title": "Un ancien salon",
-      "titleEn": "An old salon",
+      "titleEn": "A Salon of Former Days",
       "file": "data/tome3/l3c01.js",
       "start": 64334,
       "len": 6997
@@ -1493,7 +1493,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Un des spectres rouges de ce temps-là",
-      "titleEn": "One of the red spectres of that time",
+      "titleEn": "One of the Red Spectres of That Time",
       "file": "data/tome3/l3c02.js",
       "start": 71331,
       "len": 14240
@@ -1509,7 +1509,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Fin du brigand",
-      "titleEn": "End of the brigand",
+      "titleEn": "The End of the Brigand",
       "file": "data/tome3/l3c04.js",
       "start": 102293,
       "len": 6682
@@ -1517,7 +1517,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Utilité d'aller à la messe pour devenir révolutionnaire",
-      "titleEn": "The Importance of Going to Mass to Become a Revolutionary",
+      "titleEn": "The Usefulness of Going to Mass in Order to Become a Revolutionary",
       "file": "data/tome3/l3c05.js",
       "start": 108975,
       "len": 3328
@@ -1525,7 +1525,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Ce que c'est que d'avoir rencontrer un marguillier",
-      "titleEn": "What it's like to meet a warden",
+      "titleEn": "What Comes of Having Met a Churchwarden",
       "file": "data/tome3/l3c06.js",
       "start": 112303,
       "len": 13869
@@ -1533,7 +1533,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Quelque cotillon",
-      "titleEn": "Some cotillon",
+      "titleEn": "Some Petticoat",
       "file": "data/tome3/l3c07.js",
       "start": 126172,
       "len": 9092
@@ -1541,7 +1541,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Marbre contre granit",
-      "titleEn": "Marble against granite",
+      "titleEn": "Marble Against Granite",
       "file": "data/tome3/l3c08.js",
       "start": 135264,
       "len": 10227
@@ -1551,12 +1551,12 @@ window.LM_TOMES=[
    {
     "num": "Livre quatrième",
     "title": "Les amis de l'A B C",
-    "titleEn": "Friends of A B C",
+    "titleEn": "The Friends of the A B C",
     "chapters": [
      {
       "num": "I",
       "title": "Un groupe qui a failli devenir historique",
-      "titleEn": "A group that almost became historic",
+      "titleEn": "A Group That Almost Became Historic",
       "file": "data/tome3/l4c01.js",
       "start": 145491,
       "len": 29935
@@ -1564,7 +1564,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Oraison funèbre de Blondeau, par Bossuet",
-      "titleEn": "Funeral Oration of Blondeau, by Bossuet",
+      "titleEn": "Blondeau's Funeral Oration, by Bossuet",
       "file": "data/tome3/l4c02.js",
       "start": 175426,
       "len": 6727
@@ -1572,7 +1572,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Les étonnements de Marius",
-      "titleEn": "The Surprises of Marius",
+      "titleEn": "Marius's Astonishments",
       "file": "data/tome3/l4c03.js",
       "start": 182153,
       "len": 4140
@@ -1580,7 +1580,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "L'arrière-salle du café Musain",
-      "titleEn": "The back room of the Café Musain",
+      "titleEn": "The Back Room of the Café Musain",
       "file": "data/tome3/l4c04.js",
       "start": 186293,
       "len": 15456
@@ -1588,7 +1588,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Élargissement de l'horizon",
-      "titleEn": "Enlargement of the horizon",
+      "titleEn": "The Horizon Widens",
       "file": "data/tome3/l4c05.js",
       "start": 201749,
       "len": 7798
@@ -1606,12 +1606,12 @@ window.LM_TOMES=[
    {
     "num": "Livre cinquième",
     "title": "Excellence du malheur",
-    "titleEn": "Excellence of unhappiness",
+    "titleEn": "The Excellence of Misfortune",
     "chapters": [
      {
       "num": "I",
       "title": "Marius indigent",
-      "titleEn": "Marius indigent",
+      "titleEn": "Marius Destitute",
       "file": "data/tome3/l5c01.js",
       "start": 214120,
       "len": 4760
@@ -1627,7 +1627,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Marius grandi",
-      "titleEn": "Marius",
+      "titleEn": "Marius Grown Up",
       "file": "data/tome3/l5c03.js",
       "start": 225824,
       "len": 10362
@@ -1635,7 +1635,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "M. Mabeuf",
-      "titleEn": "Mr. Mabeuf",
+      "titleEn": "Monsieur Mabeuf",
       "file": "data/tome3/l5c04.js",
       "start": 236186,
       "len": 9423
@@ -1643,7 +1643,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Pauvreté, bonne voisine de misère",
-      "titleEn": "Poverty, good neighbour of misery",
+      "titleEn": "Poverty, a Good Neighbour to Misery",
       "file": "data/tome3/l5c05.js",
       "start": 245609,
       "len": 4671
@@ -1661,12 +1661,12 @@ window.LM_TOMES=[
    {
     "num": "Livre sixième",
     "title": "La conjonction de deux étoiles",
-    "titleEn": "The conjunction of two stars",
+    "titleEn": "The Conjunction of Two Stars",
     "chapters": [
      {
       "num": "I",
       "title": "Le sobriquet: mode de formation des noms de familles",
-      "titleEn": "The sobriquet: method of formation of family names",
+      "titleEn": "The Nickname: How Family Names Are Formed",
       "file": "data/tome3/l6c01.js",
       "start": 259824,
       "len": 6681
@@ -1674,7 +1674,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "_Lux facta est_",
-      "titleEn": "Lux facta",
+      "titleEn": "Lux facta est",
       "file": "data/tome3/l6c02.js",
       "start": 266505,
       "len": 4724
@@ -1682,7 +1682,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Effet de printemps",
-      "titleEn": "Effect of Spring",
+      "titleEn": "The Effect of Spring",
       "file": "data/tome3/l6c03.js",
       "start": 271229,
       "len": 2210
@@ -1690,7 +1690,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Commencement d'une grande maladie",
-      "titleEn": "Beginning of a great disease",
+      "titleEn": "The Onset of a Great Malady",
       "file": "data/tome3/l6c04.js",
       "start": 273439,
       "len": 5896
@@ -1698,7 +1698,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Divers coups de foudre tombent sur mame Bougon",
-      "titleEn": "Various thunderbolts fall on mame Bougon",
+      "titleEn": "Several Thunderbolts Fall on Ma'am Bougon",
       "file": "data/tome3/l6c05.js",
       "start": 279335,
       "len": 2421
@@ -1706,7 +1706,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Fait prisonnier",
-      "titleEn": "Taken prisoner",
+      "titleEn": "Taken Prisoner",
       "file": "data/tome3/l6c06.js",
       "start": 281756,
       "len": 5328
@@ -1714,7 +1714,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Aventures de la lettre U livrée aux conjectures",
-      "titleEn": "Adventures of the letter U delivered to conjectures",
+      "titleEn": "Adventures of the Letter U, Given Over to Conjecture",
       "file": "data/tome3/l6c07.js",
       "start": 287084,
       "len": 3816
@@ -1722,7 +1722,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Les invalides eux-mêmes peuvent être heureux",
-      "titleEn": "Invalids themselves can be happy.",
+      "titleEn": "Even Old Pensioners Can Be Happy",
       "file": "data/tome3/l6c08.js",
       "start": 290900,
       "len": 3527
@@ -1740,12 +1740,12 @@ window.LM_TOMES=[
    {
     "num": "Livre septième",
     "title": "Patron-minette",
-    "titleEn": "Miniature Patron",
+    "titleEn": "Patron-Minette",
     "chapters": [
      {
       "num": "I",
       "title": "Les mines et les mineurs",
-      "titleEn": "Mines and miners",
+      "titleEn": "Mines and Miners",
       "file": "data/tome3/l7c01.js",
       "start": 298566,
       "len": 5141
@@ -1753,7 +1753,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Le bas-fond",
-      "titleEn": "The low-bottom",
+      "titleEn": "The Lowest Depths",
       "file": "data/tome3/l7c02.js",
       "start": 303707,
       "len": 3385
@@ -1769,7 +1769,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Composition de la troupe",
-      "titleEn": "Composition of the troupe",
+      "titleEn": "The Composition of the Gang",
       "file": "data/tome3/l7c04.js",
       "start": 312230,
       "len": 5360
@@ -1779,12 +1779,12 @@ window.LM_TOMES=[
    {
     "num": "Livre huitième",
     "title": "Le mauvais pauvre",
-    "titleEn": "The poor poor",
+    "titleEn": "The Wicked Poor Man",
     "chapters": [
      {
       "num": "I",
       "title": "Marius, cherchant une fille en chapeau, rencontre un homme en casquette",
-      "titleEn": "Marius, looking for a girl in a hat, meets a man in a cap",
+      "titleEn": "Marius, Looking for a Girl in a Bonnet, Meets a Man in a Cap",
       "file": "data/tome3/l8c01.js",
       "start": 317590,
       "len": 3807
@@ -1792,7 +1792,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Trouvaille",
-      "titleEn": "Find",
+      "titleEn": "A Find",
       "file": "data/tome3/l8c02.js",
       "start": 321397,
       "len": 3528
@@ -1800,7 +1800,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "_Quadrifrons_",
-      "titleEn": "Quadrifons",
+      "titleEn": "Quadrifrons",
       "file": "data/tome3/l8c03.js",
       "start": 324925,
       "len": 8527
@@ -1808,7 +1808,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Une rose dans la misère",
-      "titleEn": "A rose in misery",
+      "titleEn": "A Rose in Misery",
       "file": "data/tome3/l8c04.js",
       "start": 333452,
       "len": 13717
@@ -1816,7 +1816,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Le judas de la providence",
-      "titleEn": "The Judas of Providence",
+      "titleEn": "Providence's Spyhole",
       "file": "data/tome3/l8c05.js",
       "start": 347169,
       "len": 5199
@@ -1824,7 +1824,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "L'homme fauve au gîte",
-      "titleEn": "The man in the gite",
+      "titleEn": "The Wild Beast in His Lair",
       "file": "data/tome3/l8c06.js",
       "start": 352368,
       "len": 8640
@@ -1832,7 +1832,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Stratégie et tactique",
-      "titleEn": "Strategy and tactics",
+      "titleEn": "Strategy and Tactics",
       "file": "data/tome3/l8c07.js",
       "start": 361008,
       "len": 6350
@@ -1840,7 +1840,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Le rayon dans le bouge",
-      "titleEn": "The Ray in the Move",
+      "titleEn": "A Ray of Light in the Hovel",
       "file": "data/tome3/l8c08.js",
       "start": 367358,
       "len": 4097
@@ -1848,7 +1848,7 @@ window.LM_TOMES=[
      {
       "num": "IX",
       "title": "Jondrette pleure presque",
-      "titleEn": "Jondrette almost crying",
+      "titleEn": "Jondrette Almost Weeps",
       "file": "data/tome3/l8c09.js",
       "start": 371455,
       "len": 7480
@@ -1856,7 +1856,7 @@ window.LM_TOMES=[
      {
       "num": "X",
       "title": "Tarif des cabriolets de régie: deux francs l'heure",
-      "titleEn": "Price of cabriolets: two francs per hour",
+      "titleEn": "Fare for Hackney Cabriolets: Two Francs an Hour",
       "file": "data/tome3/l8c10.js",
       "start": 378935,
       "len": 6602
@@ -1864,7 +1864,7 @@ window.LM_TOMES=[
      {
       "num": "XI",
       "title": "Offres de service de la misère à la douleur",
-      "titleEn": "Service offers from misery to pain",
+      "titleEn": "Misery Offers Its Services to Sorrow",
       "file": "data/tome3/l8c11.js",
       "start": 385537,
       "len": 4857
@@ -1872,7 +1872,7 @@ window.LM_TOMES=[
      {
       "num": "XII",
       "title": "Emploi de la pièce de cinq francs de M. Leblanc",
-      "titleEn": "Use of Mr. Leblanc's five-franc coin",
+      "titleEn": "The Use Made of Monsieur Leblanc's Five-Franc Piece",
       "file": "data/tome3/l8c12.js",
       "start": 390394,
       "len": 8707
@@ -1888,7 +1888,7 @@ window.LM_TOMES=[
      {
       "num": "XIV",
       "title": "Où un agent de police donne deux coups de poing à un avocat",
-      "titleEn": "Where a police officer punches a lawyer twice",
+      "titleEn": "In Which a Police Officer Gives a Lawyer Two \"Punches\"",
       "file": "data/tome3/l8c14.js",
       "start": 404133,
       "len": 6491
@@ -1896,7 +1896,7 @@ window.LM_TOMES=[
      {
       "num": "XV",
       "title": "Jondrette fait son emplette",
-      "titleEn": "Jondrette does her shopping",
+      "titleEn": "Jondrette Makes His Purchase",
       "file": "data/tome3/l8c15.js",
       "start": 410624,
       "len": 4379
@@ -1904,7 +1904,7 @@ window.LM_TOMES=[
      {
       "num": "XVI",
       "title": "Où l'on retrouvera la chanson sur un air anglais à la mode en 1832",
-      "titleEn": "Where the song will be found on a fashionable English tune in 1832",
+      "titleEn": "In Which We Hear Again the Song Set to an English Air Fashionable in 1832",
       "file": "data/tome3/l8c16.js",
       "start": 415003,
       "len": 6483
@@ -1912,7 +1912,7 @@ window.LM_TOMES=[
      {
       "num": "XVII",
       "title": "Emploi de la pièce de cinq francs de Marius",
-      "titleEn": "Use of the five-franc Marius coin",
+      "titleEn": "The Use Made of Marius's Five-Franc Piece",
       "file": "data/tome3/l8c17.js",
       "start": 421486,
       "len": 7972
@@ -1920,7 +1920,7 @@ window.LM_TOMES=[
      {
       "num": "XVIII",
       "title": "Les deux chaises de Marius se font vis-à-vis",
-      "titleEn": "Marius's two chairs are opposite each other",
+      "titleEn": "Marius's Two Chairs Face Each Other",
       "file": "data/tome3/l8c18.js",
       "start": 429458,
       "len": 2822
@@ -1928,7 +1928,7 @@ window.LM_TOMES=[
      {
       "num": "XIX",
       "title": "Se préoccuper des fonds obscurs",
-      "titleEn": "Worrying about obscure funds",
+      "titleEn": "Keeping an Eye on the Dark Corners",
       "file": "data/tome3/l8c19.js",
       "start": 432280,
       "len": 8684
@@ -1936,7 +1936,7 @@ window.LM_TOMES=[
      {
       "num": "XX",
       "title": "Le guet-apens",
-      "titleEn": "Le aguet-apens",
+      "titleEn": "The Ambush",
       "file": "data/tome3/l8c20.js",
       "start": 440964,
       "len": 49581
@@ -1944,7 +1944,7 @@ window.LM_TOMES=[
      {
       "num": "XXI",
       "title": "On devrait toujours commencer par arrêter les victimes",
-      "titleEn": "We should always start by arresting the victims.",
+      "titleEn": "One Should Always Begin by Arresting the Victims",
       "file": "data/tome3/l8c21.js",
       "start": 490545,
       "len": 6693
@@ -1952,7 +1952,7 @@ window.LM_TOMES=[
      {
       "num": "XXII",
       "title": "Le petit qui criait au tome deux",
-      "titleEn": "The boy who screamed at the two",
+      "titleEn": "The Little Boy Who Was Crying in Volume Two",
       "file": "data/tome3/l8c22.js",
       "start": 497238,
       "len": 3251
@@ -1968,12 +1968,12 @@ window.LM_TOMES=[
    {
     "num": "Livre premier",
     "title": "Quelques pages d'histoire",
-    "titleEn": "A few pages of history",
+    "titleEn": "A Few Pages of History",
     "chapters": [
      {
       "num": "I",
       "title": "Bien coupé",
-      "titleEn": "Well cut",
+      "titleEn": "Well Cut",
       "file": "data/tome4/l1c01.js",
       "start": 0,
       "len": 11961
@@ -1981,7 +1981,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Mal cousu",
-      "titleEn": "Poorly stitched",
+      "titleEn": "Badly Sewn",
       "file": "data/tome4/l1c02.js",
       "start": 11961,
       "len": 6469
@@ -1989,7 +1989,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Louis-Philippe",
-      "titleEn": "Louis - Philippe",
+      "titleEn": "Louis-Philippe",
       "file": "data/tome4/l1c03.js",
       "start": 18430,
       "len": 15694
@@ -1997,7 +1997,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Lézardes sous la fondation",
-      "titleEn": "Lizards under the foundation",
+      "titleEn": "Cracks Beneath the Foundation",
       "file": "data/tome4/l1c04.js",
       "start": 34124,
       "len": 15475
@@ -2005,7 +2005,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Faits d'où l'histoire sort et que l'histoire ignore",
-      "titleEn": "Facts From Which History Comes Out and Which History Ignores",
+      "titleEn": "Facts from Which History Springs and Which History Ignores",
       "file": "data/tome4/l1c05.js",
       "start": 49599,
       "len": 23039
@@ -2013,7 +2013,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Enjolras et ses lieutenants",
-      "titleEn": "Enjolras and his lieutenants",
+      "titleEn": "Enjolras and His Lieutenants",
       "file": "data/tome4/l1c06.js",
       "start": 72638,
       "len": 7760
@@ -2023,12 +2023,12 @@ window.LM_TOMES=[
    {
     "num": "Livre deuxième",
     "title": "Éponine",
-    "titleEn": "Eponin",
+    "titleEn": "Éponine",
     "chapters": [
      {
       "num": "I",
       "title": "Le Champ de l'Alouette",
-      "titleEn": "The Champ de l'Alouette",
+      "titleEn": "The Field of the Lark",
       "file": "data/tome4/l2c01.js",
       "start": 80398,
       "len": 12030
@@ -2036,7 +2036,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Formation embryonnaire des crimes dans l'incubation des prisons",
-      "titleEn": "Embryonic formation of crimes in prison incubation",
+      "titleEn": "The Embryonic Formation of Crimes in the Incubation of Prisons",
       "file": "data/tome4/l2c02.js",
       "start": 92428,
       "len": 9432
@@ -2044,7 +2044,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Apparition au père Mabeuf",
-      "titleEn": "Appearance to Father Mabeuf",
+      "titleEn": "An Apparition to Old Mabeuf",
       "file": "data/tome4/l2c03.js",
       "start": 101860,
       "len": 8008
@@ -2052,7 +2052,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Apparition à Marius",
-      "titleEn": "Appearance to Marius",
+      "titleEn": "An Apparition to Marius",
       "file": "data/tome4/l2c04.js",
       "start": 109868,
       "len": 8731
@@ -2062,12 +2062,12 @@ window.LM_TOMES=[
    {
     "num": "Livre troisième",
     "title": "La maison de la rue Plumet",
-    "titleEn": "The house of Plumet Street",
+    "titleEn": "The House in the Rue Plumet",
     "chapters": [
      {
       "num": "I",
       "title": "La maison à secret",
-      "titleEn": "The House of Secret",
+      "titleEn": "The House with a Secret",
       "file": "data/tome4/l3c01.js",
       "start": 118599,
       "len": 9718
@@ -2075,7 +2075,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Jean Valjean garde national",
-      "titleEn": "Jean Valjean National Guard",
+      "titleEn": "Jean Valjean, National Guardsman",
       "file": "data/tome4/l3c02.js",
       "start": 128317,
       "len": 5426
@@ -2091,7 +2091,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Changement de grille",
-      "titleEn": "Change of grid",
+      "titleEn": "A Change of Gate",
       "file": "data/tome4/l3c04.js",
       "start": 142091,
       "len": 10305
@@ -2099,7 +2099,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "La rose s'aperçoit qu'elle est une machine de guerre",
-      "titleEn": "The rose realizes that it is a war machine",
+      "titleEn": "The Rose Discovers That She Is an Engine of War",
       "file": "data/tome4/l3c05.js",
       "start": 152396,
       "len": 9222
@@ -2115,7 +2115,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "À tristesse, tristesse et demie",
-      "titleEn": "To sadness, sadness and a half",
+      "titleEn": "Sorrow Answered with Sorrow and a Half",
       "file": "data/tome4/l3c07.js",
       "start": 168572,
       "len": 10672
@@ -2123,7 +2123,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "La cadène",
-      "titleEn": "The Cadène",
+      "titleEn": "The Chain Gang",
       "file": "data/tome4/l3c08.js",
       "start": 179244,
       "len": 21343
@@ -2133,12 +2133,12 @@ window.LM_TOMES=[
    {
     "num": "Livre quatrième",
     "title": "Secours d'en bas peut être secours d'en haut",
-    "titleEn": "Rescue from below can be rescue from above",
+    "titleEn": "Help from Below May Be Help from on High",
     "chapters": [
      {
       "num": "I",
       "title": "Blessure au dehors, guérison au dedans",
-      "titleEn": "Wound outside, healing inside",
+      "titleEn": "Wound Without, Healing Within",
       "file": "data/tome4/l4c01.js",
       "start": 200587,
       "len": 4737
@@ -2146,7 +2146,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "La mère Plutarque n'est pas embarrassée pour expliquer un",
-      "titleEn": "Mother Plutarch is not embarrassed to explain a",
+      "titleEn": "Mother Plutarque Has No Trouble Explaining a Phenomenon",
       "file": "data/tome4/l4c02.js",
       "start": 205324,
       "len": 15853
@@ -2156,7 +2156,7 @@ window.LM_TOMES=[
    {
     "num": "Livre cinquième",
     "title": "Dont la fin ne ressemble pas au commencement",
-    "titleEn": "The end of which is not like the beginning",
+    "titleEn": "The End of Which Does Not Resemble the Beginning",
     "chapters": [
      {
       "num": "I",
@@ -2169,7 +2169,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Peurs de Cosette",
-      "titleEn": "Fears of Cosette",
+      "titleEn": "Cosette's Fears",
       "file": "data/tome4/l5c02.js",
       "start": 224695,
       "len": 6492
@@ -2177,7 +2177,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Enrichies des commentaires de Toussaint",
-      "titleEn": "Enriched with Toussaint's comments",
+      "titleEn": "Enriched with Commentaries by Toussaint",
       "file": "data/tome4/l5c03.js",
       "start": 231187,
       "len": 5782
@@ -2185,7 +2185,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Un cœur sous une pierre",
-      "titleEn": "A heart under a stone",
+      "titleEn": "A Heart Beneath a Stone",
       "file": "data/tome4/l5c04.js",
       "start": 236969,
       "len": 6824
@@ -2193,7 +2193,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Cosette après la lettre",
-      "titleEn": "Cosette after the letter",
+      "titleEn": "Cosette After the Letter",
       "file": "data/tome4/l5c05.js",
       "start": 243793,
       "len": 4939
@@ -2201,7 +2201,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Les vieux sont faits pour sortir à propos",
-      "titleEn": "The old are made to go out about",
+      "titleEn": "Old People Are Made to Go Out at the Right Moment",
       "file": "data/tome4/l5c06.js",
       "start": 248732,
       "len": 6752
@@ -2211,12 +2211,12 @@ window.LM_TOMES=[
    {
     "num": "Livre sixième",
     "title": "Le petit Gavroche",
-    "titleEn": "The little Gavroche",
+    "titleEn": "Little Gavroche",
     "chapters": [
      {
       "num": "I",
       "title": "Méchante espièglerie du vent",
-      "titleEn": "Wicked mischievousness of the wind",
+      "titleEn": "A Malicious Prank of the Wind",
       "file": "data/tome4/l6c01.js",
       "start": 255484,
       "len": 7089
@@ -2224,7 +2224,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Où le petit Gavroche tire parti de Napoléon le Grand",
-      "titleEn": "Where little Gavroche takes advantage of Napoleon the Great",
+      "titleEn": "In Which Little Gavroche Turns Napoléon the Great to Account",
       "file": "data/tome4/l6c02.js",
       "start": 262573,
       "len": 44304
@@ -2232,7 +2232,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Les péripéties de l'évasion",
-      "titleEn": "The adventures of escapism",
+      "titleEn": "The Twists and Turns of the Escape",
       "file": "data/tome4/l6c03.js",
       "start": 306877,
       "len": 27097
@@ -2242,7 +2242,7 @@ window.LM_TOMES=[
    {
     "num": "Livre septième",
     "title": "L'argot",
-    "titleEn": "L'argot",
+    "titleEn": "Slang",
     "chapters": [
      {
       "num": "I",
@@ -2263,7 +2263,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Argot qui pleure et argot qui rit",
-      "titleEn": "Slang that cries and slang that laughs",
+      "titleEn": "Slang That Weeps and Slang That Laughs",
       "file": "data/tome4/l7c03.js",
       "start": 367931,
       "len": 9527
@@ -2271,7 +2271,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Les deux devoirs: veiller et espérer",
-      "titleEn": "The two duties: watch and hope",
+      "titleEn": "The Two Duties: To Watch and to Hope",
       "file": "data/tome4/l7c04.js",
       "start": 377458,
       "len": 8724
@@ -2286,7 +2286,7 @@ window.LM_TOMES=[
      {
       "num": "I",
       "title": "Pleine lumière",
-      "titleEn": "Full light",
+      "titleEn": "Full Light",
       "file": "data/tome4/l8c01.js",
       "start": 386182,
       "len": 11866
@@ -2294,7 +2294,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "L'étourdissement du bonheur complet",
-      "titleEn": "The Dizziness of Complete Happiness",
+      "titleEn": "The Giddiness of Perfect Happiness",
       "file": "data/tome4/l8c02.js",
       "start": 398048,
       "len": 4388
@@ -2302,7 +2302,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Commencement d'ombre",
-      "titleEn": "Beginning of Shadow",
+      "titleEn": "The Beginning of Shadow",
       "file": "data/tome4/l8c03.js",
       "start": 402436,
       "len": 6377
@@ -2310,7 +2310,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Cab roule en anglais et jappe en argot",
-      "titleEn": "Cab rolls in English and jappes in slang",
+      "titleEn": "A Cab Rolls in English and Yelps in Slang",
       "file": "data/tome4/l8c04.js",
       "start": 408813,
       "len": 13449
@@ -2318,7 +2318,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Choses de la nuit",
-      "titleEn": "Things of the night",
+      "titleEn": "Things of the Night",
       "file": "data/tome4/l8c05.js",
       "start": 422262,
       "len": 1468
@@ -2326,7 +2326,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Marius redevient réel au point de donner son adresse à Cosette",
-      "titleEn": "Marius becomes real again to the point of giving his address to Cosette",
+      "titleEn": "Marius Becomes Real Again to the Point of Giving Cosette His Address",
       "file": "data/tome4/l8c06.js",
       "start": 423730,
       "len": 11047
@@ -2334,7 +2334,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Le vieux cœur et le jeune cœur en présence",
-      "titleEn": "The old heart and the young heart in the presence",
+      "titleEn": "The Old Heart and the Young Heart Face to Face",
       "file": "data/tome4/l8c07.js",
       "start": 434777,
       "len": 24802
@@ -2344,7 +2344,7 @@ window.LM_TOMES=[
    {
     "num": "Livre neuvième",
     "title": "Où vont-ils?",
-    "titleEn": "Where are they going?",
+    "titleEn": "Where Are They Going?",
     "chapters": [
      {
       "num": "I",
@@ -2365,7 +2365,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "M. Mabeuf",
-      "titleEn": "Mr. Mabeuf",
+      "titleEn": "Monsieur Mabeuf",
       "file": "data/tome4/l9c03.js",
       "start": 468064,
       "len": 7811
@@ -2375,12 +2375,12 @@ window.LM_TOMES=[
    {
     "num": "Livre dixième",
     "title": "Le 5 juin 1832",
-    "titleEn": "June 5, 1832",
+    "titleEn": "The 5th of June 1832",
     "chapters": [
      {
       "num": "I",
       "title": "La surface de la question",
-      "titleEn": "The surface of the question",
+      "titleEn": "The Surface of the Question",
       "file": "data/tome4/l10c01.js",
       "start": 475875,
       "len": 7622
@@ -2388,7 +2388,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Le fond de la question",
-      "titleEn": "The substance of the question",
+      "titleEn": "The Depths of the Question",
       "file": "data/tome4/l10c02.js",
       "start": 483497,
       "len": 13020
@@ -2396,7 +2396,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Un enterrement: occasion de renaître",
-      "titleEn": "A funeral: an opportunity to be reborn",
+      "titleEn": "A Burial: An Occasion for Rebirth",
       "file": "data/tome4/l10c03.js",
       "start": 496517,
       "len": 11931
@@ -2404,7 +2404,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Les bouillonnements d'autrefois",
-      "titleEn": "The bubblings of yesteryear",
+      "titleEn": "The Ferments of Former Days",
       "file": "data/tome4/l10c04.js",
       "start": 508448,
       "len": 11322
@@ -2412,7 +2412,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Originalité de Paris",
-      "titleEn": "Originality of Paris",
+      "titleEn": "The Singularity of Paris",
       "file": "data/tome4/l10c05.js",
       "start": 519770,
       "len": 5882
@@ -2422,12 +2422,12 @@ window.LM_TOMES=[
    {
     "num": "Livre onzième",
     "title": "L'atome fraternise avec l'ouragan",
-    "titleEn": "The atom fraternizes with the hurricane",
+    "titleEn": "The Atom Fraternises with the Hurricane",
     "chapters": [
      {
       "num": "I",
       "title": "Quelques éclaircissements sur les origines de la poésie de Gavroche. Influence d'un académicien sur cette poésie",
-      "titleEn": "Some clarification on the origins of Gavroche's poetry. Influence of an academician on this poetry",
+      "titleEn": "Some Light on the Origins of Gavroche's Poetry. The Influence of an Academician on That Poetry",
       "file": "data/tome4/l11c01.js",
       "start": 525652,
       "len": 4772
@@ -2435,7 +2435,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Gavroche en marche",
-      "titleEn": "Gavroche on the move",
+      "titleEn": "Gavroche on the March",
       "file": "data/tome4/l11c02.js",
       "start": 530424,
       "len": 6461
@@ -2443,7 +2443,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Juste indignation d'un perruquier",
-      "titleEn": "Just indignation of a wigmaker",
+      "titleEn": "The Righteous Indignation of a Wigmaker",
       "file": "data/tome4/l11c03.js",
       "start": 536885,
       "len": 3087
@@ -2451,7 +2451,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "L'enfant s'étonne du vieillard",
-      "titleEn": "The child is surprised at the old man.",
+      "titleEn": "The Child Is Astonished at the Old Man",
       "file": "data/tome4/l11c04.js",
       "start": 539972,
       "len": 3280
@@ -2477,12 +2477,12 @@ window.LM_TOMES=[
    {
     "num": "Livre douzième",
     "title": "Corinthe",
-    "titleEn": "Corinth",
+    "titleEn": "Corinthe",
     "chapters": [
      {
       "num": "I",
       "title": "Histoire de Corinthe depuis sa fondation",
-      "titleEn": "History of Corinth since its foundation",
+      "titleEn": "The History of Corinthe from Its Foundation",
       "file": "data/tome4/l12c01.js",
       "start": 548660,
       "len": 10861
@@ -2490,7 +2490,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Gaîtés préalables",
-      "titleEn": "Prior Gaîtés",
+      "titleEn": "Preliminary Gaieties",
       "file": "data/tome4/l12c02.js",
       "start": 559521,
       "len": 19329
@@ -2498,7 +2498,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "La nuit commence à se faire sur Grantaire",
-      "titleEn": "The night begins on Grantaire",
+      "titleEn": "Night Begins to Fall on Grantaire",
       "file": "data/tome4/l12c03.js",
       "start": 578850,
       "len": 6437
@@ -2506,7 +2506,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Essai de consolation sur la veuve Hucheloup",
-      "titleEn": "An Essay of Consolation on the Widow Hucheloup",
+      "titleEn": "An Attempt to Console the Widow Hucheloup",
       "file": "data/tome4/l12c04.js",
       "start": 585287,
       "len": 7541
@@ -2514,7 +2514,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Les préparatifs",
-      "titleEn": "Preparations",
+      "titleEn": "The Preparations",
       "file": "data/tome4/l12c05.js",
       "start": 592828,
       "len": 4085
@@ -2522,7 +2522,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "En attendant",
-      "titleEn": "In the meantime",
+      "titleEn": "Waiting",
       "file": "data/tome4/l12c06.js",
       "start": 596913,
       "len": 4775
@@ -2530,7 +2530,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "L'homme recruté rue des Billettes",
-      "titleEn": "The man recruited on rue des Billettes",
+      "titleEn": "The Man Recruited in the Rue des Billettes",
       "file": "data/tome4/l12c07.js",
       "start": 601688,
       "len": 6721
@@ -2538,7 +2538,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Plusieurs points d'interrogation à propos d'un nommé Le Cabuc qui ne se nommait peut-être pas Le Cabuc",
-      "titleEn": "Several question marks about a man named Le Cabuc who may not have been named Le Cabuc",
+      "titleEn": "Several Question Marks Concerning One Le Cabuc, Whose Name Was Perhaps Not Le Cabuc",
       "file": "data/tome4/l12c08.js",
       "start": 608409,
       "len": 8708
@@ -2548,12 +2548,12 @@ window.LM_TOMES=[
    {
     "num": "Livre treizième",
     "title": "Marius entre dans l'ombre",
-    "titleEn": "Marius enters the shadows",
+    "titleEn": "Marius Enters the Shadow",
     "chapters": [
      {
       "num": "I",
       "title": "De la rue Plumet au quartier Saint-Denis",
-      "titleEn": "From rue Plumet to the Saint-Denis district",
+      "titleEn": "From the Rue Plumet to the Saint-Denis Quarter",
       "file": "data/tome4/l13c01.js",
       "start": 617117,
       "len": 6055
@@ -2561,7 +2561,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Paris à vol de hibou",
-      "titleEn": "Paris in flight from Owl",
+      "titleEn": "An Owl's-Eye View of Paris",
       "file": "data/tome4/l13c02.js",
       "start": 623172,
       "len": 5805
@@ -2569,7 +2569,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "L'extrême bord",
-      "titleEn": "The Extreme Edge",
+      "titleEn": "The Very Edge",
       "file": "data/tome4/l13c03.js",
       "start": 628977,
       "len": 13052
@@ -2579,12 +2579,12 @@ window.LM_TOMES=[
    {
     "num": "Livre quatorzième",
     "title": "Les grandeurs du désespoir",
-    "titleEn": "The Greatness of Despair",
+    "titleEn": "The Grandeurs of Despair",
     "chapters": [
      {
       "num": "I",
       "title": "Le drapeau—Premier acte",
-      "titleEn": "The FlagFirst Act",
+      "titleEn": "The Flag—Act One",
       "file": "data/tome4/l14c01.js",
       "start": 642029,
       "len": 5175
@@ -2592,7 +2592,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Le drapeau—Deuxième acte",
-      "titleEn": "The FlagSecond Act",
+      "titleEn": "The Flag—Act Two",
       "file": "data/tome4/l14c02.js",
       "start": 647204,
       "len": 5299
@@ -2600,7 +2600,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Gavroche aurait mieux fait d'accepter la carabine d'Enjolras",
-      "titleEn": "Gavroche would have been better off accepting the Enjolras rifle",
+      "titleEn": "Gavroche Would Have Done Better to Accept Enjolras's Carbine",
       "file": "data/tome4/l14c03.js",
       "start": 652503,
       "len": 2233
@@ -2608,7 +2608,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Le baril de poudre",
-      "titleEn": "The barrel of powder",
+      "titleEn": "The Powder Keg",
       "file": "data/tome4/l14c04.js",
       "start": 654736,
       "len": 5061
@@ -2624,7 +2624,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "L'agonie de la mort après l'agonie de la vie",
-      "titleEn": "The agony of death after the agony of life",
+      "titleEn": "The Agony of Death After the Agony of Life",
       "file": "data/tome4/l14c06.js",
       "start": 663223,
       "len": 7822
@@ -2632,7 +2632,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Gavroche profond calculateur des distances",
-      "titleEn": "Deep gavroche distance calculator",
+      "titleEn": "Gavroche, a Shrewd Calculator of Distances",
       "file": "data/tome4/l14c07.js",
       "start": 671045,
       "len": 6934
@@ -2647,7 +2647,7 @@ window.LM_TOMES=[
      {
       "num": "I",
       "title": "Buvard, bavard",
-      "titleEn": "Buvard, talkative",
+      "titleEn": "Blotter, Blabber",
       "file": "data/tome4/l15c01.js",
       "start": 677979,
       "len": 18720
@@ -2655,7 +2655,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Le gamin ennemi des lumières",
-      "titleEn": "The Enemy of the Lights",
+      "titleEn": "The Gamin, an Enemy of Light",
       "file": "data/tome4/l15c02.js",
       "start": 696699,
       "len": 7603
@@ -2663,7 +2663,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Pendant que Cosette et Toussaint dorment",
-      "titleEn": "While Cosette and Toussaint sleep",
+      "titleEn": "While Cosette and Toussaint Sleep",
       "file": "data/tome4/l15c03.js",
       "start": 704302,
       "len": 2873
@@ -2671,7 +2671,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Les excès de zèle de Gavroche",
-      "titleEn": "Gavroche's excesses of zeal",
+      "titleEn": "Gavroche's Excess of Zeal",
       "file": "data/tome4/l15c04.js",
       "start": 707175,
       "len": 8701
@@ -2687,12 +2687,12 @@ window.LM_TOMES=[
    {
     "num": "Livre premier",
     "title": "La guerre entre quatre murs",
-    "titleEn": "The War Between Four Walls",
+    "titleEn": "War Between Four Walls",
     "chapters": [
      {
       "num": "I",
       "title": "La Charybde du faubourg Saint-Antoine et la Scylla du faubourg du Temple",
-      "titleEn": "The Charybde of the Faubourg Saint-Antoine and the Scylla of the Faubourg du Temple",
+      "titleEn": "The Charybdis of the Faubourg Saint-Antoine and the Scylla of the Faubourg du Temple",
       "file": "data/tome5/l1c01.js",
       "start": 0,
       "len": 16436
@@ -2700,7 +2700,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Que faire dans l'abîme à moins que l'on ne cause?",
-      "titleEn": "What to do in the abyss unless you cause?",
+      "titleEn": "What Is There to Do in the Abyss but Talk?",
       "file": "data/tome5/l1c02.js",
       "start": 16436,
       "len": 8172
@@ -2708,7 +2708,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Éclaircissement et assombrissement",
-      "titleEn": "Lightening and darkening",
+      "titleEn": "Brightening and Darkening",
       "file": "data/tome5/l1c03.js",
       "start": 24608,
       "len": 3214
@@ -2716,7 +2716,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Cinq de moins, un de plus",
-      "titleEn": "Five less, one more",
+      "titleEn": "Five Fewer, One More",
       "file": "data/tome5/l1c04.js",
       "start": 27822,
       "len": 13486
@@ -2724,7 +2724,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Quel horizon on voit du haut de la barricade",
-      "titleEn": "What horizon you can see from the top of the barricade",
+      "titleEn": "The Horizon Seen from the Top of the Barricade",
       "file": "data/tome5/l1c05.js",
       "start": 41308,
       "len": 8848
@@ -2732,7 +2732,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Marius hagard, Javert laconique",
-      "titleEn": "Marius hagard, Laconic Javert",
+      "titleEn": "Marius Haggard, Javert Laconic",
       "file": "data/tome5/l1c06.js",
       "start": 50156,
       "len": 3694
@@ -2740,7 +2740,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "La situation s'aggrave",
-      "titleEn": "The situation is getting worse",
+      "titleEn": "The Situation Worsens",
       "file": "data/tome5/l1c07.js",
       "start": 53850,
       "len": 8311
@@ -2748,7 +2748,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Les artilleurs se font prendre au sérieux",
-      "titleEn": "Gunners are being taken seriously",
+      "titleEn": "The Gunners Get Themselves Taken Seriously",
       "file": "data/tome5/l1c08.js",
       "start": 62161,
       "len": 5512
@@ -2756,7 +2756,7 @@ window.LM_TOMES=[
      {
       "num": "IX",
       "title": "Emploi de ce vieux talent de braconnier et de ce coup de fusil infaillible qui a influé sur la condamnation 1796",
-      "titleEn": "Use of this old poacher's talent and that infallible shot which influenced the condemnation 1796",
+      "titleEn": "The Use of That Old Poacher's Skill and That Unerring Shot Which Influenced the Conviction of 1796",
       "file": "data/tome5/l1c09.js",
       "start": 67673,
       "len": 3133
@@ -2764,7 +2764,7 @@ window.LM_TOMES=[
      {
       "num": "X",
       "title": "Aurore",
-      "titleEn": "Aurora",
+      "titleEn": "Dawn",
       "file": "data/tome5/l1c10.js",
       "start": 70806,
       "len": 8013
@@ -2772,7 +2772,7 @@ window.LM_TOMES=[
      {
       "num": "XI",
       "title": "Le coup de fusil qui ne manque rien et qui ne tue personne",
-      "titleEn": "The shot that misses nothing and kills no one",
+      "titleEn": "The Shot That Misses Nothing and Kills No One",
       "file": "data/tome5/l1c11.js",
       "start": 78819,
       "len": 2273
@@ -2780,7 +2780,7 @@ window.LM_TOMES=[
      {
       "num": "XII",
       "title": "Le désordre partisan de l'ordre",
-      "titleEn": "The partisan disorder of order",
+      "titleEn": "Disorder on the Side of Order",
       "file": "data/tome5/l1c12.js",
       "start": 81092,
       "len": 6702
@@ -2788,7 +2788,7 @@ window.LM_TOMES=[
      {
       "num": "XIII",
       "title": "Lueurs qui passent",
-      "titleEn": "Lights that pass",
+      "titleEn": "Passing Gleams",
       "file": "data/tome5/l1c13.js",
       "start": 87794,
       "len": 3938
@@ -2796,7 +2796,7 @@ window.LM_TOMES=[
      {
       "num": "XIV",
       "title": "Où on lira le nom de la maîtresse d'Enjolras",
-      "titleEn": "Where we will read the name of the mistress of Enjolras",
+      "titleEn": "In Which the Reader Will Find the Name of Enjolras's Mistress",
       "file": "data/tome5/l1c14.js",
       "start": 91732,
       "len": 4198
@@ -2804,7 +2804,7 @@ window.LM_TOMES=[
      {
       "num": "XV",
       "title": "Gavroche dehors",
-      "titleEn": "Gavroche Out",
+      "titleEn": "Gavroche Outside",
       "file": "data/tome5/l1c15.js",
       "start": 95930,
       "len": 5392
@@ -2812,7 +2812,7 @@ window.LM_TOMES=[
      {
       "num": "XVI",
       "title": "Comment de frère on devient père",
-      "titleEn": "How Brother Becomes a Father",
+      "titleEn": "How a Brother Becomes a Father",
       "file": "data/tome5/l1c16.js",
       "start": 101322,
       "len": 17711
@@ -2828,7 +2828,7 @@ window.LM_TOMES=[
      {
       "num": "XVIII",
       "title": "Le vautour devenu proie",
-      "titleEn": "The Vulture Becomes Prey",
+      "titleEn": "The Vulture Become Prey",
       "file": "data/tome5/l1c18.js",
       "start": 122464,
       "len": 7253
@@ -2836,7 +2836,7 @@ window.LM_TOMES=[
      {
       "num": "XIX",
       "title": "Jean Valjean se venge",
-      "titleEn": "Jean Valjean takes revenge",
+      "titleEn": "Jean Valjean Takes His Revenge",
       "file": "data/tome5/l1c19.js",
       "start": 129717,
       "len": 4608
@@ -2844,7 +2844,7 @@ window.LM_TOMES=[
      {
       "num": "XX",
       "title": "Les morts ont raison et les vivants n'ont pas tort",
-      "titleEn": "The dead are right and the living are not wrong.",
+      "titleEn": "The Dead Are Right and the Living Are Not Wrong",
       "file": "data/tome5/l1c20.js",
       "start": 134325,
       "len": 19413
@@ -2860,7 +2860,7 @@ window.LM_TOMES=[
      {
       "num": "XXII",
       "title": "Pied à pied",
-      "titleEn": "Foot on foot",
+      "titleEn": "Foot by Foot",
       "file": "data/tome5/l1c22.js",
       "start": 162877,
       "len": 7339
@@ -2868,7 +2868,7 @@ window.LM_TOMES=[
      {
       "num": "XXIII",
       "title": "Oreste à jeun et Pylade ivre",
-      "titleEn": "Orestes on an empty stomach and drunken Pylades",
+      "titleEn": "Orestes Fasting and Pylades Drunk",
       "file": "data/tome5/l1c23.js",
       "start": 170216,
       "len": 6368
@@ -2886,12 +2886,12 @@ window.LM_TOMES=[
    {
     "num": "Livre deuxième",
     "title": "L'intestin de Léviathan",
-    "titleEn": "The intestine of Leviathan",
+    "titleEn": "The Intestine of Leviathan",
     "chapters": [
      {
       "num": "I",
       "title": "La terre appauvrie par la mer",
-      "titleEn": "The land impoverished by the sea",
+      "titleEn": "The Land Impoverished by the Sea",
       "file": "data/tome5/l2c01.js",
       "start": 182139,
       "len": 8347
@@ -2915,7 +2915,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Détails ignorés",
-      "titleEn": "Details ignored",
+      "titleEn": "Little-Known Details",
       "file": "data/tome5/l2c04.js",
       "start": 203798,
       "len": 7710
@@ -2923,7 +2923,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Progrès actuel",
-      "titleEn": "Current progress",
+      "titleEn": "Present Progress",
       "file": "data/tome5/l2c05.js",
       "start": 211508,
       "len": 2631
@@ -2931,7 +2931,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Progrès futur",
-      "titleEn": "Future progress",
+      "titleEn": "Future Progress",
       "file": "data/tome5/l2c06.js",
       "start": 214139,
       "len": 10278
@@ -2941,12 +2941,12 @@ window.LM_TOMES=[
    {
     "num": "Livre troisième",
     "title": "La boue, mais l'âme",
-    "titleEn": "The mud, but the soul",
+    "titleEn": "Mire, but Soul",
     "chapters": [
      {
       "num": "I",
       "title": "Le cloaque et ses surprises",
-      "titleEn": "The cesspool and its surprises",
+      "titleEn": "The Sewer and Its Surprises",
       "file": "data/tome5/l3c01.js",
       "start": 224417,
       "len": 13258
@@ -2954,7 +2954,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Explication",
-      "titleEn": "Explanation",
+      "titleEn": "An Explanation",
       "file": "data/tome5/l3c02.js",
       "start": 237675,
       "len": 4646
@@ -2962,7 +2962,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "L'homme filé",
-      "titleEn": "The Spinned Man",
+      "titleEn": "The Man Being Tailed",
       "file": "data/tome5/l3c03.js",
       "start": 242321,
       "len": 8687
@@ -2970,7 +2970,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Lui aussi porte sa croix",
-      "titleEn": "He also carries his cross.",
+      "titleEn": "He Too Bears His Cross",
       "file": "data/tome5/l3c04.js",
       "start": 251008,
       "len": 7505
@@ -2978,7 +2978,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Pour le sable comme pour la femme il y a une finesse qui est perfidie",
-      "titleEn": "For the sand as for the woman there is a finesse that is perfidy",
+      "titleEn": "With Sand as with Woman, There Is a Fineness That Is Treachery",
       "file": "data/tome5/l3c05.js",
       "start": 258513,
       "len": 10309
@@ -2986,7 +2986,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Le fontis",
-      "titleEn": "Le fontis",
+      "titleEn": "The Sinkhole",
       "file": "data/tome5/l3c06.js",
       "start": 268822,
       "len": 4294
@@ -2994,7 +2994,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Quelque fois on échoue où l'on croit débarquer",
-      "titleEn": "Sometimes you fail where you think you're landing.",
+      "titleEn": "Sometimes We Run Aground Where We Think to Land",
       "file": "data/tome5/l3c07.js",
       "start": 273116,
       "len": 4915
@@ -3002,7 +3002,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Le pan de l'habit déchiré",
-      "titleEn": "The Pan of the Ripped Garment",
+      "titleEn": "The Torn Coat-Tail",
       "file": "data/tome5/l3c08.js",
       "start": 278031,
       "len": 9746
@@ -3010,7 +3010,7 @@ window.LM_TOMES=[
      {
       "num": "IX",
       "title": "Marius fait l'effet d'être mort à quelqu'un qui s'y connaît",
-      "titleEn": "Marius has the effect of being dead to someone who knows it.",
+      "titleEn": "Marius Looks Dead to Someone Who Knows About Such Things",
       "file": "data/tome5/l3c09.js",
       "start": 287777,
       "len": 8282
@@ -3018,7 +3018,7 @@ window.LM_TOMES=[
      {
       "num": "X",
       "title": "Rentrée de l'enfant prodigue de sa vie",
-      "titleEn": "Return of the prodigal son of his life",
+      "titleEn": "The Return of the Son Prodigal of His Life",
       "file": "data/tome5/l3c10.js",
       "start": 296059,
       "len": 3560
@@ -3026,7 +3026,7 @@ window.LM_TOMES=[
      {
       "num": "XI",
       "title": "Ébranlement dans l'absolu",
-      "titleEn": "Shaking in the Absolute",
+      "titleEn": "The Absolute Shaken",
       "file": "data/tome5/l3c11.js",
       "start": 299619,
       "len": 3362
@@ -3034,7 +3034,7 @@ window.LM_TOMES=[
      {
       "num": "XII",
       "title": "L'aïeul",
-      "titleEn": "The grandfather",
+      "titleEn": "The Grandfather",
       "file": "data/tome5/l3c12.js",
       "start": 302981,
       "len": 12008
@@ -3044,12 +3044,12 @@ window.LM_TOMES=[
    {
     "num": "Livre quatrième",
     "title": "Javert déraillé",
-    "titleEn": "Javert derailed",
+    "titleEn": "Javert Derailed",
     "chapters": [
      {
       "num": "I",
       "title": "Javert déraillé",
-      "titleEn": "Javert derailed",
+      "titleEn": "Javert Derailed",
       "file": "data/tome5/l4c01.js",
       "start": 314989,
       "len": 26431
@@ -3059,12 +3059,12 @@ window.LM_TOMES=[
    {
     "num": "Livre cinquième",
     "title": "Le petit-fils et le grand-père",
-    "titleEn": "Grandson and Grandfather",
+    "titleEn": "The Grandson and the Grandfather",
     "chapters": [
      {
       "num": "I",
       "title": "Où l'on revoit l'arbre à l'emplâtre de zinc",
-      "titleEn": "Where we see the tree with the zinc plaster",
+      "titleEn": "In Which We See Again the Tree with the Zinc Plaster",
       "file": "data/tome5/l5c01.js",
       "start": 341420,
       "len": 6886
@@ -3072,7 +3072,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Marius, en sortant de la guerre civile, s'apprête à la guerre domestique",
-      "titleEn": "Marius, on leaving the civil war, is preparing for a domestic war.",
+      "titleEn": "Marius, Emerging from Civil War, Prepares for Domestic War",
       "file": "data/tome5/l5c02.js",
       "start": 348306,
       "len": 9994
@@ -3080,7 +3080,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Marius attaque",
-      "titleEn": "Marius",
+      "titleEn": "Marius Attacks",
       "file": "data/tome5/l5c03.js",
       "start": 358300,
       "len": 5973
@@ -3088,7 +3088,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Mademoiselle Gillenormand finit par ne plus trouver mauvais que M. Fauchelevent soit entré avec quelque chose sous le bras",
-      "titleEn": "Miss Gillenormand ends up no longer finding it bad that Mr. Fauchelevent entered with something under his arm.",
+      "titleEn": "Mademoiselle Gillenormand Ends by No Longer Minding That Monsieur Fauchelevent Came In with Something Under His Arm",
       "file": "data/tome5/l5c04.js",
       "start": 364273,
       "len": 10135
@@ -3096,7 +3096,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Déposez plutôt votre argent dans telle forêt que chez tel notaire",
-      "titleEn": "Deposit your money in such a forest as at such a notary",
+      "titleEn": "Better to Deposit Your Money in a Certain Forest Than with a Certain Notary",
       "file": "data/tome5/l5c05.js",
       "start": 374408,
       "len": 2542
@@ -3104,7 +3104,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "Les deux vieillards font tout, chacun à leur façon, pour que Cosette soit heureuse",
-      "titleEn": "The two old men do everything, each in their own way, so that Cosette is happy.",
+      "titleEn": "The Two Old Men Do Everything, Each in His Own Way, to Make Cosette Happy",
       "file": "data/tome5/l5c06.js",
       "start": 376950,
       "len": 17481
@@ -3112,7 +3112,7 @@ window.LM_TOMES=[
      {
       "num": "VII",
       "title": "Les effets de rêve mêlés au bonheur",
-      "titleEn": "The effects of dreams mixed with happiness",
+      "titleEn": "Dreamlike Effects Mingled with Happiness",
       "file": "data/tome5/l5c07.js",
       "start": 394431,
       "len": 5045
@@ -3120,7 +3120,7 @@ window.LM_TOMES=[
      {
       "num": "VIII",
       "title": "Deux hommes impossibles à retrouver",
-      "titleEn": "Two men impossible to find",
+      "titleEn": "Two Men Impossible to Find",
       "file": "data/tome5/l5c08.js",
       "start": 399476,
       "len": 8457
@@ -3130,12 +3130,12 @@ window.LM_TOMES=[
    {
     "num": "Livre sixième",
     "title": "La nuit blanche",
-    "titleEn": "The White Night",
+    "titleEn": "The Sleepless Night",
     "chapters": [
      {
       "num": "I",
       "title": "Le 16 février 1833",
-      "titleEn": "February 16, 1833",
+      "titleEn": "The 16th of February 1833",
       "file": "data/tome5/l6c01.js",
       "start": 407933,
       "len": 17624
@@ -3143,7 +3143,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Jean Valjean a toujours son bras en écharpe",
-      "titleEn": "Jean Valjean always has his arm in a scarf",
+      "titleEn": "Jean Valjean Still Has His Arm in a Sling",
       "file": "data/tome5/l6c02.js",
       "start": 425557,
       "len": 20108
@@ -3159,7 +3159,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "_Immortale jecur_",
-      "titleEn": "Immortal Jecur",
+      "titleEn": "Immortale jecur",
       "file": "data/tome5/l6c04.js",
       "start": 450779,
       "len": 9507
@@ -3169,7 +3169,7 @@ window.LM_TOMES=[
    {
     "num": "Livre septième",
     "title": "La dernière gorgée du calice",
-    "titleEn": "The Last Sip of the Chalice",
+    "titleEn": "The Last Draught from the Cup",
     "chapters": [
      {
       "num": "I",
@@ -3182,7 +3182,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Les obscurités que peut contenir une révélation",
-      "titleEn": "The darkness that a revelation may contain",
+      "titleEn": "The Obscurities a Revelation May Contain",
       "file": "data/tome5/l7c02.js",
       "start": 496306,
       "len": 17636
@@ -3192,12 +3192,12 @@ window.LM_TOMES=[
    {
     "num": "Livre huitième",
     "title": "La décroissance crépusculaire",
-    "titleEn": "The twilight decay",
+    "titleEn": "The Fading Twilight",
     "chapters": [
      {
       "num": "I",
       "title": "La chambre d'en bas",
-      "titleEn": "The room below",
+      "titleEn": "The Downstairs Room",
       "file": "data/tome5/l8c01.js",
       "start": 513942,
       "len": 8893
@@ -3205,7 +3205,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Autre pas en arrière",
-      "titleEn": "Another step back",
+      "titleEn": "Another Step Backwards",
       "file": "data/tome5/l8c02.js",
       "start": 522835,
       "len": 5510
@@ -3213,7 +3213,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Ils se souviennent du jardin de la rue Plumet",
-      "titleEn": "They remember the garden of Plumet Street",
+      "titleEn": "They Remember the Garden in the Rue Plumet",
       "file": "data/tome5/l8c03.js",
       "start": 528345,
       "len": 8896
@@ -3231,12 +3231,12 @@ window.LM_TOMES=[
    {
     "num": "Livre neuvième",
     "title": "Suprême ombre, suprême aurore",
-    "titleEn": "Supreme shadow, supreme aurora",
+    "titleEn": "Supreme Shadow, Supreme Dawn",
     "chapters": [
      {
       "num": "I",
       "title": "Pitié pour les malheureux, mais indulgence pour les heureux",
-      "titleEn": "Pity for the unfortunate, but indulgence for the happy.",
+      "titleEn": "Pity for the Unhappy, but Indulgence for the Happy",
       "file": "data/tome5/l9c01.js",
       "start": 541053,
       "len": 4481
@@ -3244,7 +3244,7 @@ window.LM_TOMES=[
      {
       "num": "II",
       "title": "Dernières palpitations de la lampe sans huile",
-      "titleEn": "Latest palpitations of the oil-free lamp",
+      "titleEn": "The Last Flickerings of the Lamp Without Oil",
       "file": "data/tome5/l9c02.js",
       "start": 545534,
       "len": 3107
@@ -3252,7 +3252,7 @@ window.LM_TOMES=[
      {
       "num": "III",
       "title": "Une plume pèse à qui soulevait la charrette Fauchelevent",
-      "titleEn": "A feather weighs to who lifted the cart Fauchelevent",
+      "titleEn": "A Pen Weighs Heavy on the Man Who Lifted Fauchelevent's Cart",
       "file": "data/tome5/l9c03.js",
       "start": 548641,
       "len": 5678
@@ -3260,7 +3260,7 @@ window.LM_TOMES=[
      {
       "num": "IV",
       "title": "Bouteille d'encre qui ne réussit qu'à blanchir",
-      "titleEn": "Bottle of ink that only succeeds in bleaching",
+      "titleEn": "A Bottle of Ink That Succeeds Only in Whitening",
       "file": "data/tome5/l9c04.js",
       "start": 554319,
       "len": 37511
@@ -3268,7 +3268,7 @@ window.LM_TOMES=[
      {
       "num": "V",
       "title": "Nuit derrière laquelle il y a le jour",
-      "titleEn": "The night behind which there is the day",
+      "titleEn": "Night Behind Which There Is Day",
       "file": "data/tome5/l9c05.js",
       "start": 591830,
       "len": 20552
@@ -3276,7 +3276,7 @@ window.LM_TOMES=[
      {
       "num": "VI",
       "title": "L'herbe cache et la pluie efface",
-      "titleEn": "The grass hides and the rain erases",
+      "titleEn": "The Grass Hides and the Rain Effaces",
       "file": "data/tome5/l9c06.js",
       "start": 612382,
       "len": 1473
