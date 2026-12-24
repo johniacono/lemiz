@@ -4,6 +4,8 @@ A web app for reading *Les Misérables* in French, with English translations and
 
 Read it at https://johniacono.github.io/lemiz/
 
+On a Mac it can also be built as a standalone app, which works without a browser or a network: `./macapp/build.sh`.
+
 ## Credits
 
 - Text: Victor Hugo, from [Project Gutenberg](https://www.gutenberg.org/) (public domain).
