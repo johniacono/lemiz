@@ -2,6 +2,7 @@
 (it can be run again at any time: what is already applied is left alone).
 
   proofread/en.json       {French sentence: English translation}  replaces the machine translation of that sentence
+  proofread/titles.json   {French title: English title}  replaces the machine translation of a livre or chapter title
   proofread/glosses.json  {word: [part of speech, gender, [English senses]]}  an English entry added to the dictionary
                           for a word of the book that had none for that part of speech
 
@@ -40,6 +41,25 @@ for path in sorted(glob.glob(os.path.join(data, "tome*", "*.js"))):
             f.write(f"LM_CHAPTER({m.group(1)},{js(d)});\n")
         changed += n; files += 1
 print(f"translations: {changed} sentences replaced in {files} chapters; {len(tr) - len(used)} of {len(tr)} corrections match no sentence")
+
+# ---- livre and chapter titles (the table of contents)
+tt = json.load(open(os.path.join(HERE, "proofread", "titles.json"), encoding="utf-8"))
+path = os.path.join(data, "tomes.js")
+src = open(path, encoding="utf-8").read()
+m = re.fullmatch(r"window\.LM_TOMES=(.*);\n", src, re.S)
+if not m:
+    sys.exit("unexpected format: tomes.js")
+tomes = json.loads(m.group(1))
+n = 0
+for t in tomes:
+    for lv in t["livres"]:
+        for x in [lv] + lv["chapters"]:
+            if x["title"] in tt and x.get("titleEn") != tt[x["title"]]:
+                x["titleEn"] = tt[x["title"]]; n += 1
+if n:
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("window.LM_TOMES=" + json.dumps(tomes, ensure_ascii=False, indent=1) + ";\n")
+print(f"titles: {n} replaced")
 
 # ---- dictionary
 gl = json.load(open(os.path.join(HERE, "proofread", "glosses.json"), encoding="utf-8"))
